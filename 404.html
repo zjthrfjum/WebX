@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>404 – Seite nicht gefunden | WebX</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    .error-hero{ min-height:70vh; display:grid; place-items:center; text-align:center; padding:60px 0 }
+    .error-hero h1{ font-size: clamp(48px, 12vw, 160px); margin:0; letter-spacing: .06em; line-height:1; background: linear-gradient(90deg, var(--brand), var(--brand-2)); -webkit-background-clip:text; background-clip:text; color:transparent; }
+    .error-hero p{ color:var(--muted); max-width:680px; margin:10px auto 20px }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html#top" class="brand" aria-label="WebX Startseite">
+        <span class="logo-mark" aria-hidden="true">W</span>
+        </span>
+        <span class="tag">WebEx</span>
+      </a>
+      <nav class="main-nav" aria-label="Hauptmenü">
+        <a href="index.html#vorteile">Vorteile</a>
+        <a href="index.html#ablauf">Ablauf &amp; Dauer</a>
+        <a href="index.html#pakete">Pakete &amp; Preise</a>
+        <a href="index.html#kontakt">Kontakt</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="error-hero">
+    <div class="container">
+      <h1>404</h1>
+      <p>Ups — diese Seite gibt es nicht. Vielleicht war der Link falsch oder die Seite wurde verschoben.</p>
+      <div>
+        <a class="btn btn-primary" href="index.html#top">Zur Startseite</a>
+        <a class="btn btn-ghost" href="index.html#kontakt">Kontakt aufnehmen</a>
+      </div>
+      <p style="margin-top:12px;color:var(--muted)">Oder schreib uns: <a href="mailto:webx.webstudio@gmail.com">webx.webstudio@gmail.com</a></p>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <p class="copyright">© 2025 WebX, Fritz Müller</p>
+      <div class="footer-links">
+        <a href="impressum.html">Impressum</a>
+        <a href="datenschutz.html">Datenschutz</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
